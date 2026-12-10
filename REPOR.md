@@ -22,4 +22,8 @@
 
 <img width="1885" height="972" alt="изображение" src="https://github.com/user-attachments/assets/d7392bf3-5c03-49a1-9850-01fa6e1c4911" />
 Рисунок 1. Встановлення бібліотеки matplotlib для графіки
+<img width="784" height="866" alt="изображение" src="https://github.com/user-attachments/assets/98493902-b884-440c-a77f-5ae2ef6b92e8" />
+Рисунок 2. Виконання програми через PyCharm.
+<img width="1919" height="1038" alt="изображение" src="https://github.com/user-attachments/assets/c2389c1b-6d66-4f01-8c08-768ddde43c76" />
+Рисунок 3. Друга частина програми
 
